@@ -204,4 +204,4 @@ Over HTTPS you can **install** the app from the browser menu. After the first lo
 الوثائق التقنية بالإنجليزية لتناسب المساهمين.
 
 #### الترخيص
-[MIT](LICENSE)
+[رخصة الاستخدام الشخصي](LICENSE)

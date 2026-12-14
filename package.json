@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Personal local-first flashcard and knowledge app (PWA) with an optional MS account to sync devices",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22"
   },
